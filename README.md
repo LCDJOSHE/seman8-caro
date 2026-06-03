@@ -235,12 +235,10 @@ Durante la ejecución de la práctica se verificó que:
 * La comunicación entre servicios se realizó mediante la red privada configurada en Docker.
 
 **Insertar capturas de pantalla correspondientes a:**
+<img width="1081" height="368" alt="image" src="https://github.com/user-attachments/assets/759084e7-0a5c-4599-8ff1-4dd9176d6f55" />
+<img width="1030" height="677" alt="image" src="https://github.com/user-attachments/assets/df0c9a3e-5106-4c58-96ac-753f86ae4aa9" />
+<img width="1186" height="493" alt="image" src="https://github.com/user-attachments/assets/c3282bcd-a363-41d2-a02e-e380b04657b8" />
 
-1. Contenedores en ejecución.
-2. Construcción de imágenes Docker.
-3. Acceso a pgAdmin.
-4. Conexión exitosa a PostgreSQL.
-5. Funcionamiento de la aplicación backend.
 
 ---
 
